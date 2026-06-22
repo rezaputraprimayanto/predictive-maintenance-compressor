@@ -4,7 +4,7 @@ Predictive Maintenance Dashboard for MetroPT-3 Compressor Anomaly Detection
 
 ## Overview
 
-RADAR is a full-stack predictive maintenance monitoring dashboard designed to monitor compressor sensor data from the MetroPT-3 dataset. The dashboard supports simulated real-time monitoring, anomaly detection, anomaly history, root cause analysis, recommended corrective actions, PDF report generation, and email notification.
+RADAR is a predictive maintenance monitoring dashboard designed to monitor compressor sensor data from the MetroPT-3 dataset. The dashboard supports simulated real-time monitoring, anomaly detection, anomaly history, root cause analysis, recommended corrective actions, PDF report generation, and email notification.
 
 This system is developed as a prototype/research implementation using historical MetroPT-3 CSV data streamed as simulated real-time sensor data. The system uses a PyTorch LSTM Autoencoder model to detect abnormal operating patterns, calculate anomaly ratio, generate anomaly reports, and support maintenance decision-making.
 
