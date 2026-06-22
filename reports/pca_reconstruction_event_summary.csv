@@ -1,0 +1,2 @@
+model,n_failure_events,n_detected_events,n_detected_before_failure_1h,n_detected_before_failure_24h,n_detected_during_failure,event_recall,early_warning_1h_recall,early_warning_24h_recall,mean_lead_time_hours_1h,mean_lead_time_hours_24h
+pca_reconstruction,4,3,2,2,3,0.75,0.5,0.5,0.28611111111111115,4.705277777777778

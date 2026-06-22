@@ -1,0 +1,4 @@
+split,normal_outside_24h,warning_1h,warning_24h,failure
+train,22035,0,0,0
+validation,5083,0,0,0
+test,117045,163,2861,2989

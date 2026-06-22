@@ -1,0 +1,2 @@
+train_batches,validation_batches,batch_size,device
+87,20,256,cuda

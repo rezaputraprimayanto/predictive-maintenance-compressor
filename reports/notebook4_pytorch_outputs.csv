@@ -1,0 +1,15 @@
+type,path
+model,..\models\lstm_autoencoder_pytorch.pt
+model_config,..\models\lstm_autoencoder_pytorch_config.json
+threshold,..\models\lstm_autoencoder_pytorch_threshold.json
+report,..\reports\lstm_autoencoder_pytorch_training_history.csv
+report,..\reports\lstm_autoencoder_pytorch_score_summary.csv
+report,..\reports\lstm_autoencoder_pytorch_threshold_summary.csv
+report,..\reports\lstm_autoencoder_pytorch_window_metrics.csv
+report,..\reports\lstm_autoencoder_pytorch_event_results.csv
+report,..\reports\lstm_autoencoder_pytorch_event_summary.csv
+report,..\reports\lstm_autoencoder_pytorch_false_alert_summary.csv
+report,..\reports\lstm_autoencoder_pytorch_model_summary_metrics.csv
+report,..\reports\model_comparison_with_lstm_pytorch.csv
+processed,..\data\processed\lstm_pytorch_validation_scores.csv.gz
+processed,..\data\processed\lstm_pytorch_test_scores.csv.gz

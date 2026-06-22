@@ -1,0 +1,17 @@
+{
+    "model": "lstm_autoencoder_pytorch",
+    "score_column": "lstm_pytorch_score",
+    "timestamp_column": "window_end_time",
+    "sequence_column": "sequence_id",
+    "threshold": 388.02940949999885,
+    "threshold_percentile": 98.5,
+    "threshold_calibration_source": "validation_scores",
+    "min_consecutive": 4,
+    "window_positive_definition": "is_failure_or_is_warning_24h",
+    "event_recall": 1.0,
+    "early_warning_1h_recall": 0.75,
+    "early_warning_24h_recall": 0.75,
+    "false_alert_groups_per_day": 0.2895099742769494,
+    "mean_lead_time_hours_1h": 0.3430555555555556,
+    "mean_lead_time_hours_24h": 0.3430555555555556
+}

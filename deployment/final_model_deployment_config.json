@@ -1,0 +1,88 @@
+{
+    "project": "MetroPT-3 predictive maintenance anomaly detection",
+    "selected_model": "lstm_autoencoder_pytorch_optimized",
+    "framework": "PyTorch",
+    "model_artifact": "..\\models\\lstm_autoencoder_pytorch.pt",
+    "scaler_artifact": "..\\models\\robust_scaler.pkl",
+    "feature_medians_artifact": "..\\models\\feature_medians.csv",
+    "preprocessing_config": "..\\models\\preprocessing_config.json",
+    "threshold_config": "..\\models\\lstm_autoencoder_pytorch_optimized_threshold.json",
+    "feature_columns": [
+        "scaled_TP2",
+        "scaled_TP3",
+        "scaled_H1",
+        "scaled_DV_pressure",
+        "scaled_Reservoirs",
+        "scaled_Oil_temperature",
+        "scaled_Motor_current"
+    ],
+    "raw_analog_columns": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current"
+    ],
+    "windowing": {
+        "effective_sampling_seconds": 10,
+        "window_size": 60,
+        "window_duration_minutes": 10.0,
+        "stride": 10,
+        "stride_duration_minutes": 1.6666666666666667
+    },
+    "scoring": {
+        "method": "mean_absolute_reconstruction_error",
+        "threshold": 388.02940949999885,
+        "threshold_percentile": 98.5,
+        "threshold_calibration_source": "validation_scores"
+    },
+    "alert_rule": {
+        "min_consecutive_anomaly_windows": 4,
+        "alert_condition": "reconstruction_error_above_threshold_for_min_consecutive_windows"
+    },
+    "performance": {
+        "model": "lstm_autoencoder_pytorch_optimized",
+        "threshold": 388.02940949999885,
+        "threshold_percentile": 98.5,
+        "min_consecutive": 4,
+        "n_failure_events": 4,
+        "n_detected_events": 4,
+        "n_detected_before_failure_1h": 3,
+        "n_detected_before_failure_24h": 3,
+        "n_detected_during_failure": 4,
+        "event_recall": 1.0,
+        "early_warning_1h_recall": 0.75,
+        "early_warning_24h_recall": 0.75,
+        "mean_lead_time_hours_1h": 0.3430555555555556,
+        "mean_lead_time_hours_24h": 0.3430555555555556,
+        "median_lead_time_hours_1h": 0.0722222222222222,
+        "median_lead_time_hours_24h": 0.0722222222222222,
+        "test_days": 176.1597337962963,
+        "total_alert_windows": 8244,
+        "false_alert_windows": 5256,
+        "false_alert_windows_per_day": 29.83655734901267,
+        "total_alert_groups": 57,
+        "false_alert_groups": 51,
+        "false_alert_groups_per_day": 0.2895099742769494,
+        "window_precision": 0.3624454148471616,
+        "window_recall": 0.5144628099173554,
+        "window_accuracy": 0.9342725297262984,
+        "window_f1": 0.4252775405636208,
+        "tp": 2988,
+        "fp": 5256,
+        "tn": 111807,
+        "fn": 2820,
+        "calibration_source": "validation_scores",
+        "mean_lead_time_minutes_1h": 20.583333333333336,
+        "mean_lead_time_minutes_24h": 20.583333333333336
+    },
+    "reports": {
+        "final_model_summary": "..\\reports\\final_model_summary.csv",
+        "final_event_evaluation": "..\\reports\\final_event_evaluation.csv",
+        "final_window_metrics": "..\\reports\\final_window_metrics.csv",
+        "final_model_comparison": "..\\reports\\final_model_comparison.csv",
+        "final_model_card": "..\\reports\\final_model_card_metropt3.md"
+    }
+}

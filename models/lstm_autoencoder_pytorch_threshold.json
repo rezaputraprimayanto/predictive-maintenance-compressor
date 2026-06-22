@@ -1,0 +1,8 @@
+{
+    "model": "lstm_autoencoder_pytorch",
+    "score_method": "mean_absolute_reconstruction_error",
+    "threshold_method": "validation_normal_percentile",
+    "threshold_percentile": 99.0,
+    "threshold": 632.5667724609375,
+    "min_consecutive_alerts": 3
+}

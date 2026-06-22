@@ -1,0 +1,4 @@
+split,x_windows,metadata_rows,is_equal
+train,22035,22035,True
+validation,5083,5083,True
+test,122871,122871,True

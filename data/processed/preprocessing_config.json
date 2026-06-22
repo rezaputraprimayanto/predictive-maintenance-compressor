@@ -1,0 +1,80 @@
+{
+    "input_data_path": "..\\data\\processed\\metropt3_initial_clean.csv",
+    "labeled_scaled_path": "..\\data\\processed\\metropt3_labeled_scaled.csv.gz",
+    "effective_sampling_seconds": 10,
+    "gap_threshold_seconds": 60,
+    "window_size": 60,
+    "stride": 10,
+    "train_days": 30,
+    "validation_days": 7,
+    "train_start": "2020-02-01T00:00:00",
+    "train_end": "2020-03-01T23:59:55",
+    "validation_start": "2020-03-02T00:00:05",
+    "validation_end": "2020-03-08T23:59:54",
+    "test_start": "2020-03-09T00:00:04",
+    "test_end": "2020-09-01T03:59:50",
+    "analog_columns": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current"
+    ],
+    "scaled_columns": [
+        "scaled_TP2",
+        "scaled_TP3",
+        "scaled_H1",
+        "scaled_DV_pressure",
+        "scaled_Reservoirs",
+        "scaled_Oil_temperature",
+        "scaled_Motor_current"
+    ],
+    "scaler": "RobustScaler",
+    "failure_events": [
+        {
+            "failure_event_id": 1,
+            "start_time": "2020-04-18 00:00:00",
+            "end_time": "2020-04-18 23:59:00",
+            "failure_type": "Air Leak",
+            "severity": "High Stress",
+            "report": "Air leak",
+            "duration_hours": 23.983333333333334
+        },
+        {
+            "failure_event_id": 2,
+            "start_time": "2020-05-29 23:30:00",
+            "end_time": "2020-05-30 06:00:00",
+            "failure_type": "Air Leak",
+            "severity": "High Stress",
+            "report": "Air leak with maintenance record",
+            "duration_hours": 6.5
+        },
+        {
+            "failure_event_id": 3,
+            "start_time": "2020-06-05 10:00:00",
+            "end_time": "2020-06-07 14:30:00",
+            "failure_type": "Air Leak",
+            "severity": "High Stress",
+            "report": "Air leak with maintenance record",
+            "duration_hours": 52.5
+        },
+        {
+            "failure_event_id": 4,
+            "start_time": "2020-07-15 14:30:00",
+            "end_time": "2020-07-15 19:00:00",
+            "failure_type": "Air Leak",
+            "severity": "High Stress",
+            "report": "Air leak with maintenance record",
+            "duration_hours": 4.5
+        }
+    ],
+    "output_files": {
+        "scaler": "..\\models\\robust_scaler.pkl",
+        "feature_medians": "..\\models\\feature_medians.csv",
+        "train_windows": "..\\data\\processed\\windows_train.npz",
+        "validation_windows": "..\\data\\processed\\windows_validation.npz",
+        "test_windows": "..\\data\\processed\\windows_test.npz"
+    }
+}

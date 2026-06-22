@@ -1,0 +1,5 @@
+failure_id,failure_start,failure_end,detected_event,detected_before_failure_1h,detected_before_failure_24h,detected_during_failure,first_alert_before_1h,first_alert_before_24h,lead_time_hours_1h,lead_time_hours_24h,n_alert_windows_before_1h,n_alert_windows_before_24h,n_alert_windows_during_failure
+1,2020-04-18 00:00:00,2020-04-18 23:59:00,True,False,False,True,,,,,0,0,848
+2,2020-05-29 23:30:00,2020-05-30 06:00:00,True,True,True,True,2020-05-29 23:25:40,2020-05-29 23:25:40,0.07222222222222222,0.07222222222222222,3,3,236
+3,2020-06-05 10:00:00,2020-06-07 14:30:00,True,True,True,True,2020-06-05 09:59:44,2020-06-05 09:59:44,0.0044444444444444444,0.0044444444444444444,1,1,1715
+4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,True,True,True,2020-07-15 13:32:51,2020-07-15 13:32:51,0.9525,0.9525,31,31,154

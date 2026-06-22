@@ -1,0 +1,4 @@
+split,windows,window_size,features,metadata_rows
+train,22035,60,7,22035
+validation,5083,60,7,5083
+test,122871,60,7,122871

@@ -1,0 +1,9 @@
+LSTMAutoencoder(
+  (encoder_lstm): LSTM(7, 64, batch_first=True)
+  (encoder_dropout): Dropout(p=0.2, inplace=False)
+  (bottleneck): Linear(in_features=64, out_features=32, bias=True)
+  (activation): ReLU()
+  (decoder_lstm): LSTM(32, 64, batch_first=True)
+  (decoder_dropout): Dropout(p=0.2, inplace=False)
+  (reconstruction): Linear(in_features=64, out_features=7, bias=True)
+)trainable_parameters: 46311

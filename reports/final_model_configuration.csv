@@ -1,0 +1,2 @@
+model,framework,model_artifact,scaler,feature_set,n_features,window_size,window_duration_minutes,stride,stride_duration_minutes,effective_sampling_seconds,threshold,threshold_percentile,min_consecutive_alerts
+lstm_autoencoder_pytorch_optimized,PyTorch,..\models\lstm_autoencoder_pytorch.pt,RobustScaler,analog_sensor_scaled,7,60,10.0,10,1.6666666666666667,10,388.02940949999885,98.5,4

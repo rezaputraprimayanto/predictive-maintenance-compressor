@@ -1,0 +1,3 @@
+model,test_days,total_alert_windows,false_alert_windows,false_alert_windows_per_day,total_alert_groups,false_alert_groups,false_alert_groups_per_day
+isolation_forest,176.16650462962963,6142,3204,18.187339339768656,36,27,0.1532640955598482
+pca_reconstruction,176.16650462962963,5123,2307,13.095565498391476,212,205,1.163671836658107

@@ -1,0 +1,17 @@
+kategori,file
+data,..\data\processed\metropt3_labeled_scaled.csv.gz
+model_artifact,..\models\robust_scaler.pkl
+model_artifact,..\models\feature_medians.csv
+model_artifact,..\models\preprocessing_config.json
+window,..\data\processed\windows_train.npz
+window,..\data\processed\windows_validation.npz
+window,..\data\processed\windows_test.npz
+metadata,..\data\processed\windows_train_metadata.csv
+metadata,..\data\processed\windows_validation_metadata.csv
+metadata,..\data\processed\windows_test_metadata.csv
+report,..\reports\failure_events.csv
+report,..\reports\label_summary.csv
+report,..\reports\split_summary.csv
+report,..\reports\gap_summary.csv
+report,..\reports\scaler_report.csv
+report,..\reports\window_summary.csv

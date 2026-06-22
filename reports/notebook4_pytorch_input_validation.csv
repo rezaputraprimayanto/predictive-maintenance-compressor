@@ -1,0 +1,10 @@
+check,status
+train_window_metadata_match,True
+validation_window_metadata_match,True
+test_window_metadata_match,True
+train_window_size_match,True
+validation_window_size_match,True
+test_window_size_match,True
+train_feature_count_match,True
+validation_feature_count_match,True
+test_feature_count_match,True

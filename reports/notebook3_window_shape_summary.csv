@@ -1,0 +1,4 @@
+split,n_windows,window_size,n_features
+train,22035,60,7
+validation,5083,60,7
+test,122871,60,7

@@ -1,0 +1,2 @@
+model,score_method,threshold_method,threshold_percentile,threshold,min_consecutive_alerts
+lstm_autoencoder_pytorch,mean_absolute_reconstruction_error,validation_normal_percentile,99.0,632.5667724609375,3

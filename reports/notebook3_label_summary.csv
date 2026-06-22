@@ -1,0 +1,4 @@
+split,failure_windows,warning_1h_windows,warning_24h_windows,normal_outside_24h_windows
+train,0,0,0,22035
+validation,0,0,0,5083
+test,2989,163,2861,117045

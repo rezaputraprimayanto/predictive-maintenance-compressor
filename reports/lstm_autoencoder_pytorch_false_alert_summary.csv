@@ -1,0 +1,2 @@
+model,test_days,total_alert_windows,false_alert_windows,false_alert_windows_per_day,total_alert_groups,false_alert_groups,false_alert_groups_per_day
+lstm_autoencoder_pytorch,176.16650462962963,3683,1650,9.366139173101836,110,56,0.3178810870870926

@@ -1,0 +1,36 @@
+{
+    "notebook": "03_baseline_anomaly_models.ipynb",
+    "input_files": {
+        "train_windows": "..\\data\\processed\\windows_train.npz",
+        "validation_windows": "..\\data\\processed\\windows_validation.npz",
+        "test_windows": "..\\data\\processed\\windows_test.npz",
+        "train_metadata": "..\\data\\processed\\windows_train_metadata.csv",
+        "validation_metadata": "..\\data\\processed\\windows_validation_metadata.csv",
+        "test_metadata": "..\\data\\processed\\windows_test_metadata.csv",
+        "failure_events": "..\\reports\\failure_events.csv",
+        "preprocessing_config": "..\\models\\preprocessing_config.json"
+    },
+    "models": {
+        "isolation_forest": {
+            "artifact": "..\\models\\isolation_forest_baseline.pkl",
+            "score_method": "negative_decision_function",
+            "threshold": 0.2125899385260916,
+            "threshold_percentile": 99.0
+        },
+        "pca_reconstruction": {
+            "artifact": "..\\models\\pca_reconstruction_baseline.pkl",
+            "score_method": "mean_absolute_reconstruction_error",
+            "threshold": 67.70901947021487,
+            "threshold_percentile": 99.0,
+            "n_components": 19,
+            "explained_variance_ratio": 0.9522411823272705
+        }
+    },
+    "alert_rule": {
+        "min_consecutive_alerts": 3,
+        "window_size": 60,
+        "stride": 10,
+        "effective_sampling_seconds": 10
+    },
+    "best_baseline_model": "pca_reconstruction"
+}

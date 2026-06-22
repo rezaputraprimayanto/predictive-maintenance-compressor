@@ -1,0 +1,80 @@
+{
+    "notebook": "04_lstm_autoencoder_training_pytorch.ipynb",
+    "input_files": {
+        "train_windows": "..\\data\\processed\\windows_train.npz",
+        "validation_windows": "..\\data\\processed\\windows_validation.npz",
+        "test_windows": "..\\data\\processed\\windows_test.npz",
+        "train_metadata": "..\\data\\processed\\windows_train_metadata.csv",
+        "validation_metadata": "..\\data\\processed\\windows_validation_metadata.csv",
+        "test_metadata": "..\\data\\processed\\windows_test_metadata.csv",
+        "failure_events": "..\\reports\\failure_events.csv",
+        "preprocessing_config": "..\\models\\preprocessing_config.json"
+    },
+    "runtime": {
+        "framework": "PyTorch",
+        "torch_version": "2.5.1+cu121",
+        "cuda_available": true,
+        "cuda_version": "12.1",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU"
+    },
+    "model": {
+        "artifact": "..\\models\\lstm_autoencoder_pytorch.pt",
+        "architecture": "LSTM Autoencoder",
+        "loss": "MAE",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "epochs_requested": 50,
+        "epochs_completed": 50,
+        "best_epoch": 50,
+        "batch_size": 256,
+        "window_size": 60,
+        "stride": 10,
+        "effective_sampling_seconds": 10,
+        "n_features": 7,
+        "feature_columns": [
+            "scaled_TP2",
+            "scaled_TP3",
+            "scaled_H1",
+            "scaled_DV_pressure",
+            "scaled_Reservoirs",
+            "scaled_Oil_temperature",
+            "scaled_Motor_current"
+        ],
+        "encoder_hidden_dim": 64,
+        "latent_dim": 32,
+        "dropout_rate": 0.2,
+        "trainable_parameters": 46311
+    },
+    "threshold": {
+        "method": "validation_normal_percentile",
+        "percentile": 99.0,
+        "threshold": 632.5667724609375,
+        "score_method": "mean_absolute_reconstruction_error"
+    },
+    "alert_rule": {
+        "min_consecutive_alerts": 3
+    },
+    "performance_summary": {
+        "model": "lstm_autoencoder_pytorch",
+        "n_failure_events": 4,
+        "n_detected_events": 4,
+        "n_detected_before_failure_1h": 1,
+        "n_detected_before_failure_24h": 1,
+        "n_detected_during_failure": 4,
+        "event_recall": 1.0,
+        "early_warning_1h_recall": 0.25,
+        "early_warning_24h_recall": 0.25,
+        "mean_lead_time_hours_1h": 0.017222222222222222,
+        "mean_lead_time_hours_24h": 0.017222222222222222,
+        "test_days": 176.16650462962963,
+        "total_alert_windows": 3683,
+        "false_alert_windows": 1650,
+        "false_alert_windows_per_day": 9.366139173101836,
+        "total_alert_groups": 110,
+        "false_alert_groups": 56,
+        "false_alert_groups_per_day": 0.3178810870870926,
+        "threshold": 632.5667724609375,
+        "threshold_percentile": 99.0
+    }
+}

@@ -1,0 +1,2 @@
+model,n_failure_events,n_detected_events,n_detected_before_failure_1h,n_detected_before_failure_24h,n_detected_during_failure,event_recall,early_warning_1h_recall,early_warning_24h_recall,mean_lead_time_hours_1h,mean_lead_time_hours_24h
+lstm_autoencoder_pytorch,4,4,1,1,4,1.0,0.25,0.25,0.017222222222222222,0.017222222222222222

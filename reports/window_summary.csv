@@ -1,0 +1,4 @@
+split,n_windows,window_size,n_features,failure_windows,warning_1h_windows,warning_24h_windows,file
+train,22035,60,7,0,0,0,..\data\processed\windows_train.npz
+validation,5083,60,7,0,0,0,..\data\processed\windows_validation.npz
+test,122871,60,7,2989,163,2861,..\data\processed\windows_test.npz

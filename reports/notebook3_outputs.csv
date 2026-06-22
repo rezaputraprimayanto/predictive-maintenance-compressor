@@ -1,0 +1,17 @@
+kategori,file
+model,..\models\isolation_forest_baseline.pkl
+model,..\models\pca_reconstruction_baseline.pkl
+model_config,..\models\baseline_model_config.json
+score,..\data\processed\baseline_validation_scores.csv.gz
+score,..\data\processed\baseline_test_scores.csv.gz
+report,..\reports\baseline_model_comparison.csv
+report,..\reports\baseline_window_metrics.csv
+report,..\reports\baseline_event_metrics.csv
+report,..\reports\baseline_event_results.csv
+report,..\reports\baseline_false_alert_metrics.csv
+figure,..\reports\figures\isolation_forest_validation_score_distribution.png
+figure,..\reports\figures\pca_validation_score_distribution.png
+figure,..\reports\figures\isolation_forest_test_score_timeline.png
+figure,..\reports\figures\pca_test_score_timeline.png
+figure,..\reports\figures\isolation_forest_alert_timeline.png
+figure,..\reports\figures\pca_alert_timeline.png

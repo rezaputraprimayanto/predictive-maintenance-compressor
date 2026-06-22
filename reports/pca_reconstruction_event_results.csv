@@ -1,0 +1,5 @@
+model,failure_event_id,failure_type,start_time,end_time,detected_before_failure_1h,detected_before_failure_24h,detected_during_failure,detected_event,first_alert_time_1h,first_alert_time_24h,first_alert_time_during_failure,lead_time_hours_1h,lead_time_hours_24h,early_1h_alert_windows,early_24h_alert_windows,failure_alert_windows
+pca_reconstruction,1,Air Leak,2020-04-18 00:00:00,2020-04-18 23:59:00,0,0,1,1,,,2020-04-18 00:37:02,,,0,0,855
+pca_reconstruction,2,Air Leak,2020-05-29 23:30:00,2020-05-30 06:00:00,1,1,1,1,2020-05-29 22:55:56,2020-05-29 22:55:56,2020-05-29 23:30:37,0.5677777777777778,0.5677777777777778,6,6,238
+pca_reconstruction,3,Air Leak,2020-06-05 10:00:00,2020-06-07 14:30:00,1,1,1,1,2020-06-05 09:59:44,2020-06-05 01:09:26,2020-06-05 10:01:23,0.0044444444444444444,8.842777777777778,1,5,1712
+pca_reconstruction,4,Air Leak,2020-07-15 14:30:00,2020-07-15 19:00:00,0,0,0,0,,,,,,0,0,0
